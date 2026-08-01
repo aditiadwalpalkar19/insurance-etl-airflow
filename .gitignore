@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.env
+
+# Airflow
+logs/
+
+# Build/cache
+.pytest_cache/
+.mypy_cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Generated data (if applicable)
+data/archive/*
+data/processed/*
+data/failed/*
+!data/archive/.gitkeep
+!data/processed/.gitkeep
+!data/failed/.gitkeep
